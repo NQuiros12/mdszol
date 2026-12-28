@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MDZ Online - Noticias de Argentina y Mendoza</title>
+  <link rel="icon" href="/tenants/mdz/favicon.ico">
+  <link rel="preconnect" href="https://img.mdzol.com">
+  <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/files/inter-latin-400-normal.woff2" rel="stylesheet" type="font.css">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="min-h-screen bg-white flex flex-col">
+    <link rel="stylesheet" href="/tenants/mdz/styles.css?v=d43f7d30"/>
+    <div data-e80-frag="css" style="display:contents">
+      <style>
+        /* Base typografía de mdzol.com */
+        html { font-size: 17px; }
+        :root {
+          --primary: #e30613;
+          --muted: #f5f5f5;
+          --e80-header-sticky-h: 64px;
+        }
+        @media (min-width: 1024px) {
+          :root { --e80-header-sticky-h: 84px; }
+        }
+        
+        /* Contenedor */
+        .mdz-container { width: 100%; margin-left: auto; margin-right: auto; }
+        @media (min-width: 1024px) { .mdz-container { max-width: 1024px; } }
+        @media (min-width: 1298px) { .mdz-container { max-width: 1298px; } }
+        
+        /* Barra AHORA */
+        .modulo--nube-tags { --primary: #e30613; --muted: #f5f5f5; }
+        .modulo--nube-tags > .bg-muted { box-shadow: 0 0 0 100vmax #f5f5f5; clip-path: inset(0 -100vmax); }
+        
+        /* Módulo dólar hoy */
+        .modulo--slider-monedas .slider-monedas { background-color: #f2f2f2; padding-inline: 0.625rem; }
+        .modulo--slider-monedas .slider-monedas__titulo { font-weight: 400; }
+        
+        /* Últimas noticias */
+        .modulo--ultimas-noticias .ultimas-noticias-item { padding-bottom: 0.875rem; margin-bottom: 0.75rem; border-bottom: solid 1px #cdcdcd; }
+        .modulo--ultimas-noticias .ultimas-noticias-hora { font-family: "Inter", Arial, Helvetica, sans-serif; font-size: 0.75rem; font-weight: 500; line-height: 1.5; }
+        .modulo--ultimas-noticias .ultimas-noticias-titulo { font-size: 0.9375rem; font-weight: 500; line-height: 1.25; }
+        
+        /* Layout móvil */
+        @media (max-width: 767px) {
+          .portada-row .news-article__title { font-size: 24px !important; line-height: 1.25 !important; }
+        }
+        
+        /* Estilo para la noticia principal */
+        .news-article--horizontal .news-article__media {
+          width: 36%;
+        }
+      </style>
+      
+      <!-- Header con menú -->
+      <header class="site-header">
+        <div class="mdz-container">
+          <a href="/" class="site-logo">
+            <img src="/tenants/mdz/images/logo-oscuro.svg" alt="MDZ Online" class="row-title-logo">
+          </a>
+          <nav class="site-header__nav">
+            <a href="/economia" class="nav-item">Economía</a>
+            <a href="/mundo" class="nav-item">Mundo</a>
+            <a href="/deportes" class="nav-item">Deportes</a>
+            <a href="/show" class="nav-item">Espectáculos</a>
+            <a href="/tecnologia" class="nav-item">Tecnología</a>
+          </nav>
+        </div>
+      </header>
+      
+      <!-- Barra AHORA -->
+      <div class="modulo--nube-tags">
+        <div class="bg-muted py-2">
+          <span class="text-primary font-medium uppercase tracking-[0.15em] text-xs block">AHORA</span>
+          <a href="#" class="ml-4 text-primary">Trump endurece política comercial</a>
+          <a href="#" class="ml-4 text-primary">Dólar hoy</a>
+        </div>
+      </div>
+      
+      <!-- Módulo dólar hoy -->
+      <div class="modulo--slider-monedas">
+        <div class="slider-monedas">
+          <span class="slider-monedas__titulo text-xs uppercase tracking-[0.15em] text-primary block">Dólar hoy</span>
+          <div class="slider-monedas__track">
+            <div class="slider-monedas__item">$267.50</div>
+            <div class="slider-monedas__item">$268.10</div>
+          </div>
+          <button class="slider-monedas__nav">←</button>
+          <button class="slider-monedas__nav">→</button>
+        </div>
+      </div>
+      
+      <!-- Portada principal -->
+      <main>
+        <div class="home-page-container">
+          <div class="mdz-container">
+            <div class="portada-row">
+              <!-- Noticia destacada -->
+              <article class="news-article news-article--horizontal">
+                <div class="news-article__media relative overflow-hidden bg-muted aspect-[16/9]">
+                  <img src="https://img.mdzol.com/placeholder.jpg" alt="Noticia falsa" class="w-full h-full object-cover">
+                </div>
+                <div class="news-article__category text-muted-foreground text-[11px] uppercase tracking-[0.15em] block">Economía</div>
+                <h3 class="news-article__title group-hover-underline font-semibold mt-1 text-black text-[17px] leading-[1.2]">
+                  <a href="#" class="block">Trump endurece su política comercial externa contra sus vecinos canadienses y mejicanos</a>
+                </h3>
+                <p class="news-article__author text-muted-foreground text-[11px] uppercase tracking-[0.15em] mt-1">Por Redacción MDZ</p>
+                <p class="news-article__excerpt text-muted-foreground/80 text-xs mt-2">Esta vez utiliza como "arma" el aumento del costo de los pasajes hacia esos destinos. Las ultimas medidas arancelarias que el presidente Donald Trump ensayó contra Canadá y Méjico, sus socios del NAFTA, provocaron airadas propuestas de parte de los gobiernos de estos países.</p>
+              </article>
+              
+              <!-- Columna 2 -->
+              <div class="portada-col-bg" style="background-color: #dadcdf;"></div>
+              <div class="portada-col-bg" style="background-color: #dadcdf;"></div>
+              
+              <!-- Columna 3 - Más noticias -->
+              <aside class="article__related mt-8 w-full" aria-label="Últimas noticias">
+                <h2 class="article__related-title uppercase text-black mb-4" style="font-family: var(--font-mono); font-size: 15px; font-weight: 500; line-height: 22.5px; padding-top: 8.5px">Últimas noticias</h2>
+                <div class="article__related-grid flex flex-col divide-y divide-gray-200 sm:divide-y-0 sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-6 md:grid-cols-4">
+                  <article class="article__related-item group flex gap-3 py-3 sm:block sm:py-0">
+                    <a href="#" class="article__related-item flex items-center gap-3 p-2 rounded-md hover:bg-accent transition-colors group">
+                      <div class="relative shrink-0 w-[96px] aspect-square overflow-hidden bg-gray-100 sm:w-auto sm:aspect-[16/9] sm:mb-3">
+                        <img src="https://img.mdzol.com/placeholder.jpg" alt="Noticia" class="w-full h-full object-cover">
+                      </div>
+                      <div class="flex-1 min-w-0">
+                        <span class="text-black text-[11px] font-medium uppercase tracking-[0.15em] block">Tecnología</span>
+                        <h3 class="group-hover-underline font-semibold text-[15px] leading-[1.2] mt-1 sm:text-[17px] sm:mt-2 text-black line-clamp-3 sm:line-clamp-4">Nueva actualización de software</h3>
+                      </div>
+                    </a>
+                  </article>
+                  <article class="article__related-item group flex gap-3 py-3 sm:block sm:py-0">
+                    <a href="#" class="article__related-item flex items-center gap-3 p-2 rounded-md hover:bg-accent transition-colors group">
+                      <div class="relative shrink-0 w-[96px] aspect-square overflow-hidden bg-gray-100 sm:w-auto sm:aspect-[16/9] sm:mb-3">
+                        <img src="https://img.mdzol.com/placeholder.jpg" alt="Noticia" class="w-full h-full object-cover">
+                      </div>
+                      <div class="flex-1 min-w-0">
+                        <span class="text-black text-[11px] font-medium uppercase tracking-[0.15em] block">Mundo</span>
+                        <h3 class="group-hover-underline font-semibold text-[15px] leading-[1.2] mt-1 sm:text-[17px] sm:mt-2 text-black line-clamp-3 sm:line-clamp-4">Acuerdo comercial internacional</h3>
+                      </div>
+                    </a>
+                  </article>
+                  <article class="article__related-item group flex gap-3 py-3 sm:block sm:py-0">
+                    <a href="#" class="article__related-item flex items-center gap-3 p-2 rounded-md hover:bg-accent transition-colors group">
+                      <div class="relative shrink-0 w-[96px] aspect-square overflow-hidden bg-gray-100 sm:w-auto sm:aspect-[16/9] sm:mb-3">
+                        <img src="https://img.mdzol.com/placeholder.jpg" alt="Noticia" class="w-full h-full object-cover">
+                      </div>
+                      <div class="flex-1 min-w-0">
+                        <span class="text-black text-[11px] font-medium uppercase tracking-[0.15em] block">Deportes</span>
+                        <h3 class="group-hover-underline font-semibold text-[15px] leading-[1.2] mt-1 sm:text-[17px] sm:mt-2 text-black line-clamp-3 sm:line-clamp-4">Resultados del fin de semana</h3>
+                      </div>
+                    </a>
+                  </article>
+                  <article class="article__related-item group flex gap-3 py-3 sm:block sm:py-0">
+                    <a href="#" class="article__related-item flex items-center gap-3 p-2 rounded-md hover:bg-accent transition-colors group">
+                      <div class="relative shrink-0 w-[96px] aspect-square overflow-hidden bg-gray-100 sm:w-auto sm:aspect-[16/9] sm:mb-3">
+                        <img src="https://img.mdzol.com/placeholder.jpg" alt="Noticia" class="w-full h-full object-cover">
+                      </div>
+                      <div class="flex-1 min-w-0">
+                        <span class="text-black text-[11px] font-medium uppercase tracking-[0.15em] block">Economía</span>
+                        <h3 class="group-hover-underline font-semibold text-[15px] leading-[1.2] mt-1 sm:text-[17px] sm:mt-2 text-black line-clamp-3 sm:line-clamp-4">Nuevas categorías monotributo</h3>
+                      </div>
+                    </a>
+                  </article>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </main>
+      
+      <!-- Footer -->
+      <footer class="border-t border-gray-200">
+        <div class="mdz-container py-8">
+          <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="text-muted-foreground text-xs uppercase tracking-[0.15em] block">MDZ Online</div>
+            <div class="flex gap-4">
+              <a href="#" class="text-primary hover:underline">Política de privacidad</a>
+              <a href="#" class="text-primary hover:underline">Términos y condiciones</a>
+            </div>
+            <div class="text-primary text-xs">2026 MDZ Online</div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/files/inter-latin-400-normal.woff2" type="module"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+// Empty - all interactivity is simulated via links and CSS
